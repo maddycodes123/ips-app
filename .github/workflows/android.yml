@@ -32,7 +32,7 @@ jobs:
 
       - name: Download project source
         run: |
-          curl -L -o ips.zip "https://muse.ai/files/1369266576278936/2059644114709612/i08odej7748p4bl6dw7287bh/ips-rn-project-debug20.zip"
+          curl -L -o ips.zip "https://muse.ai/files/1369266576278936/1733385911916662/y80g0h5zxp2oixmb8rvebd3v/ips-rn-project-debug21.zip"
           unzip -q ips.zip
           ls ips-rn
 
